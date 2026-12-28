@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+/extract
+*.bin
+*.npy
+*.npz
+*.pgn
